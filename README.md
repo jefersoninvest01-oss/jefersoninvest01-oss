@@ -35,7 +35,7 @@ Sempre aberto para colaborações, discussões sobre código e novas oportunidad
 - 💼 [LinkedIn](https://www.linkedin.com/in/jeferson-teles-dev/)
 - 📧 [Email](mailto:jefersoninvest01@gmail.com)
 - 🌐 [Portfólio](https://jefersoninvest01-oss.github.io/)
-- 📱 [WhatsApp](https://wa.me/5500000000000)
+- 📱 [WhatsApp](https://wa.me/5571984765758?text=Quero%20saber%20mais%20sobre%20os%20servi%C3%A7os%20)
 - 📷 [Instagram](https://instagram.com/)
 - 🐙 [GitHub](https://github.com/jefersoninvest01-oss)
 
